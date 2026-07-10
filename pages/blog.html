@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Luxe Salon</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-scissors"></i>
+                <span>Luxe Salon</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+        <h1>Beauty & Wellness Tips</h1>
+        <p>Expert advice, trends, and tips for your beauty journey</p>
+    </section>
+
+    <!-- Blog Container -->
+    <section class="blog-container">
+        <!-- Filter Buttons -->
+        <div class="blog-filter">
+            <button class="filter-btn active" data-filter="all">All Articles</button>
+            <button class="filter-btn" data-filter="hair">Hair Care</button>
+            <button class="filter-btn" data-filter="skincare">Skincare</button>
+            <button class="filter-btn" data-filter="makeup">Makeup</button>
+            <button class="filter-btn" data-filter="wellness">Wellness</button>
+            <button class="filter-btn" data-filter="trends">Trends</button>
+        </div>
+
+        <!-- Blog Grid -->
+        <div class="blog-grid">
+            <!-- Hair Care Articles -->
+            <div class="blog-card" data-category="hair">
+                <div class="blog-image">
+                    <i class="fas fa-cut"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Hair Care</span>
+                    <div class="blog-date">July 5, 2024</div>
+                    <h3>10 Essential Hair Care Tips for Healthy, Shiny Hair</h3>
+                    <p class="blog-excerpt">Learn the secrets to maintaining healthy, lustrous hair with our expert tips on proper washing, conditioning, and styling techniques...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="hair">
+                <div class="blog-image">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Hair Care</span>
+                    <div class="blog-date">July 1, 2024</div>
+                    <h3>Hair Color Trends for Summer 2024</h3>
+                    <p class="blog-excerpt">Discover the hottest hair color trends this summer! From balayage to money pieces, find the perfect shade for your style...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="hair">
+                <div class="blog-image">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Hair Care</span>
+                    <div class="blog-date">June 28, 2024</div>
+                    <h3>Hair Extensions: Everything You Need to Know</h3>
+                    <p class="blog-excerpt">Thinking about getting hair extensions? Learn about different types, maintenance, and how to choose the right extensions for you...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Skincare Articles -->
+            <div class="blog-card" data-category="skincare">
+                <div class="blog-image">
+                    <i class="fas fa-face-smile"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Skincare</span>
+                    <div class="blog-date">June 25, 2024</div>
+                    <h3>The Perfect Skincare Routine for Your Skin Type</h3>
+                    <p class="blog-excerpt">Not all skin is the same! Discover how to build a personalized skincare routine based on your unique skin type and concerns...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="skincare">
+                <div class="blog-image">
+                    <i class="fas fa-water"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Skincare</span>
+                    <div class="blog-date">June 20, 2024</div>
+                    <h3>Chemical Peels vs Microdermabrasion: Which Is Right for You?</h3>
+                    <p class="blog-excerpt">Compare these two popular exfoliation treatments and learn which one will give you the best results for your skin goals...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="skincare">
+                <div class="blog-image">
+                    <i class="fas fa-sparkles"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Skincare</span>
+                    <div class="blog-date">June 15, 2024</div>
+                    <h3>Anti-Aging Secrets: Keeping Your Skin Young and Radiant</h3>
+                    <p class="blog-excerpt">Explore proven anti-aging treatments and skincare tips that will help you maintain youthful, glowing skin for years to come...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Makeup Articles -->
+            <div class="blog-card" data-category="makeup">
+                <div class="blog-image">
+                    <i class="fas fa-makeup"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Makeup</span>
+                    <div class="blog-date">June 10, 2024</div>
+                    <h3>Contouring & Highlighting: Master the Art</h3>
+                    <p class="blog-excerpt">Learn professional contouring and highlighting techniques to sculpt and enhance your face like a makeup artist...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="makeup">
+                <div class="blog-image">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Makeup</span>
+                    <div class="blog-date">June 5, 2024</div>
+                    <h3>Wedding Makeup Guide: Look Stunning on Your Big Day</h3>
+                    <p class="blog-excerpt">Complete guide to bridal makeup including makeup artist tips, product recommendations, and how to ensure your makeup lasts all day...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="makeup">
+                <div class="blog-image">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Makeup</span>
+                    <div class="blog-date">May 30, 2024</div>
+                    <h3>Eye Makeup Tips: Create the Perfect Look</h3>
+                    <p class="blog-excerpt">Master eyeshadow application, eyeliner techniques, and mascara tips to create any eye look you desire...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Wellness Articles -->
+            <div class="blog-card" data-category="wellness">
+                <div class="blog-image">
+                    <i class="fas fa-om"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Wellness</span>
+                    <div class="blog-date">May 25, 2024</div>
+                    <h3>The Healing Power of Massage Therapy</h3>
+                    <p class="blog-excerpt">Discover the physical and mental benefits of massage therapy and how it can improve your overall wellness and quality of life...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="wellness">
+                <div class="blog-image">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Wellness</span>
+                    <div class="blog-date">May 20, 2024</div>
+                    <h3>Self-Care Sunday: Your Weekly Wellness Ritual</h3>
+                    <p class="blog-excerpt">Create the perfect self-care routine with spa treatments, skincare, relaxation techniques, and mindfulness practices...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="wellness">
+                <div class="blog-image">
+                    <i class="fas fa-hearts"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Wellness</span>
+                    <div class="blog-date">May 15, 2024</div>
+                    <h3>Aromatherapy for Stress Relief and Relaxation</h3>
+                    <p class="blog-excerpt">Learn how essential oils and aromatherapy can help reduce stress, improve mood, and promote overall well-being...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Trends Articles -->
+            <div class="blog-card" data-category="trends">
+                <div class="blog-image">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Trends</span>
+                    <div class="blog-date">May 10, 2024</div>
+                    <h3>Beauty Trends 2024: What's Hot This Year</h3>
+                    <p class="blog-excerpt">Stay updated with the latest beauty trends including skincare innovations, makeup styles, and hair trends dominating 2024...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="trends">
+                <div class="blog-image">
+                    <i class="fas fa-sparkles"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Trends</span>
+                    <div class="blog-date">May 5, 2024</div>
+                    <h3>Sustainable Beauty: Eco-Friendly Products & Practices</h3>
+                    <p class="blog-excerpt">Explore the growing sustainable beauty movement and discover eco-friendly, cruelty-free products for conscious consumers...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-card" data-category="trends">
+                <div class="blog-image">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="blog-content">
+                    <span class="blog-category">Trends</span>
+                    <div class="blog-date">April 30, 2024</div>
+                    <h3>Bold and Beautiful: Dare to Stand Out</h3>
+                    <p class="blog-excerpt">Embrace your individuality with bold makeup looks, vibrant hair colors, and daring styles that celebrate your unique personality...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section style="background: linear-gradient(135deg, var(--secondary-color) 0%, #2a2a2a 100%); color: var(--white); padding: 4rem 2rem; text-align: center;">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1rem; color: var(--primary-color);">Stay Updated</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 2rem;">Subscribe to our newsletter for exclusive beauty tips, promotions, and latest trends delivered to your inbox.</p>
+        <form style="max-width: 500px; margin: 0 auto; display: flex; gap: 1rem;">
+            <input type="email" placeholder="Enter your email" style="flex: 1; padding: 1rem; border: none; border-radius: 5px; font-size: 1rem;">
+            <button type="submit" class="cta-btn" style="white-space: nowrap;">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Luxe Salon</h3>
+                <p>Your destination for premium beauty and wellness services. We're committed to excellence and customer satisfaction.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Beauty Street, New York</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@luxesalon.com</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>Monday - Friday: 9:00 AM - 8:00 PM</p>
+                <p>Saturday: 9:00 AM - 6:00 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="animated-line"></div>
+            <p>&copy; 2024 Luxe Salon. All rights reserved. | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
